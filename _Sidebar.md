@@ -7,7 +7,7 @@
 
 <!-- Installation -->
 ## 3. 📝 기타 자료
-- 팀 컨벤션(./installation/prerequisites.md)
+- [팀 컨벤션](https://github.com/TeamProject-Farmer/front-end/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 코드리뷰 가이드(./installation/installation-guide.md)
 - 개인별 기록할 사항(./installation/troubleshooting.md)
 
