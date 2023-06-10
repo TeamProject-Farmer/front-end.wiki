@@ -8,6 +8,6 @@
 <!-- Installation -->
 ## 3. 📝 기타 자료
 - [팀 컨벤션](https://github.com/TeamProject-Farmer/front-end/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- 코드리뷰 가이드(./installation/installation-guide.md)
+- [코드리뷰 가이드](https://github.com/TeamProject-Farmer/front-end/wiki/%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - 개인별 기록할 사항(./installation/troubleshooting.md)
 
