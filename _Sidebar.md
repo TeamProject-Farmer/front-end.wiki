@@ -5,6 +5,7 @@
 6/10 ~ 6/18
 - [6월 10일](https://github.com/TeamProject-Farmer/front-end/wiki/6%EC%9B%94-10%EC%9D%BC)
 - [6월 11일](https://github.com/TeamProject-Farmer/front-end/wiki/6%EC%9B%94-11%EC%9D%BC)
+- [6월 12일](https://github.com/TeamProject-Farmer/front-end/wiki/6%EC%9B%94-12%EC%9D%BC)
 
 <!-- Installation -->
 ## 3. 📝 기타 자료
