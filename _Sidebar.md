@@ -13,7 +13,7 @@
 
 6/28 ~ 7/6
 - [6월 29일](https://github.com/TeamProject-Farmer/front-end/wiki/6%EC%9B%94-29%EC%9D%BC)
-- [7월 2일] (https://github.com/TeamProject-Farmer/front-end/wiki/7%EC%9B%94-2%EC%9D%BC)
+- [7월 2일](https://github.com/TeamProject-Farmer/front-end/wiki/7%EC%9B%94-2%EC%9D%BC)
 <!-- Installation -->
 ## 3. 📝 기타 자료
 - [팀 컨벤션](https://github.com/TeamProject-Farmer/front-end/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
